@@ -1,0 +1,402 @@
+
+header {
+    background-color: rgb(212, 212, 212);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+nav li {
+    margin-right: 20px;
+    list-style-type: none;
+    text-decoration: none;
+
+}
+
+h1 {
+    color:rgb(6, 30, 41);
+    text-align:start;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+}
+ 
+H2 {
+    color: rgb(6, 30, 41);
+    text-align:start;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+}
+
+H3 {
+    color:rgb(6, 30, 41);
+    text-align:start;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+}
+
+h4 {
+    color:rgb(6, 30, 41);
+    text-align:start;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+}
+
+p {
+    color:rgb(24, 26, 26);
+    text-align:start;
+    font-family: "Rubik", sans-serif;;
+    font-size: 16px;
+}
+
+li { 
+    color:rgb(6, 30, 41);
+    text-align:start;
+    font-family: "Rubik", sans-serif;
+    font-size: 16px;
+    font-optical-sizing: auto;
+    font-weight:normal
+
+}
+
+
+
+
+
+
+
+
+
+
+
+.card {
+    width: 250px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow:  4px 15px rgba(172, 172, 172, 0.1);
+    transition: 0.3s;
+    }
+
+    .card li {
+        color: #272424;
+        margin-bottom: 20px;
+        text-align:center;
+        padding: 10px;
+    }
+
+    .card h2 {
+        margin-bottom: 10px;
+        color: #222;
+    }
+
+    .card p {
+        color: #272424;
+        margin-bottom: 20px;
+        text-align: start;
+    }
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: contain; /* mantiene la imagen completa */
+        border-radius: 10px;
+        margin-bottom: 15px;
+        }
+
+.footer {
+    background-color: rgb(53, 53, 53);
+    padding: 20px;
+    text-align: center;
+    font-family: "Rubik", sans-serif;
+    color: #332727;
+}
+
+.titulofooter {
+    color: #d3d3d3;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.texto-footer {
+    color: #d3d3d3;
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-family: "Rubik", sans-serif;
+}
+
+.cinta {
+    list-style-type: none;
+    text-decoration: none;
+    background-color: rgb(172, 181, 185);
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    margin: 5px;
+    font-family: "Rubik", sans-serif;
+    color: #ffffff;
+}
+
+.cinta a {
+    text-decoration: none;
+    color: #000000;
+    font-family: "Rubik", sans-serif;
+}
+
+.contenedor_padre {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin:0% auto;
+}
+
+.contenedor_cinta {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    height: 100%;
+}
+
+.elmundo {
+    list-style-type: none;
+     margin:0% auto;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around; 
+    align-items: center;
+    align-self: center;
+}
+
+.contenido {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ferro {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.ferro img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.ferro-texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 80%;
+    text-align: center;
+}
+ .ferro p {
+    color: #fff;
+    font-size: 24px;
+    line-height: 1.5;
+    text-align: center;
+    font-family: rubik, sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+ .ferro h2 {
+    color: #fff;
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.boton-ferro {
+   
+    width: fit-content;
+    margin: 20px auto 0;
+    padding: 12px 35px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+    font-family: "Rubik", sans-serif;
+    display: inline-block;
+    font-size: 18px;                    
+    background-color: #ffffff;
+    color: #000;
+
+}
+
+
+
+
+.tarjeta-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    margin: 40px auto;
+    padding: 30px;
+    max-width: 1000px;
+    background-color: #f2f2f2;
+    border-radius: 15px;
+}
+
+
+.tarjeta-info img {
+    width: 350px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+.info-texto {
+    flex: 1;
+}
+
+
+
+   
+
+.mundo-intro {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    margin: 50px 0;
+}
+
+.mundo-intro img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.mundo-intro::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1;
+}
+
+
+.mundo-texto {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    width: 80%;
+}
+
+
+.mundo-texto h2 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+
+.mundo-texto p {
+    color: white;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:768px){
+
+    header{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+        padding:0;
+    }
+
+    nav li{
+        margin:10px 0;
+    }
+
+    .contenedor_padre{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .contenedor_cinta{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:100%;
+        max-width:300px;
+    }
+
+    h1{
+        font-size:34px;
+    }
+
+    h2{
+        font-size:30px;
+    }
+
+    h3{
+        font-size:24px;
+    }
+
+    h4{
+        font-size:20px;
+    }
+
+    p{
+        font-size:20px;
+    }
+
+    img{
+        max-width:100%;
+        height:auto;
+    }
+
+    .cinta{
+        width:90%;
+    }
+}           
